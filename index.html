@@ -1,0 +1,902 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Serai Kabini | Best Resort in Kabini</title>
+  <meta name="description" content="The Serai Kabini - inspired by the waterfront. 20 exclusive riverside residences beside Kabini's backwater banks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-top container">
+      <a href="#home" class="logo-brand" aria-label="The Serai home">
+        <svg class="logo-icon" viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="32" r="30" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+          <path d="M8 32c8-12 16-12 24 0s16 12 24 0" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+          <path d="M8 24c8-8 16-8 24 0s16 8 24 0" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+          <path d="M8 40c8-8 16-8 24 0s16 8 24 0" fill="none" stroke="#1a1a1a" stroke-width="1.2"/>
+          <path d="M16 16c6-6 12-6 18 0s12 6 18 0" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+          <path d="M16 48c6 6 12 6 18 0s12-6 18 0" fill="none" stroke="#1a1a1a" stroke-width="1"/>
+        </svg>
+        <span class="logo-wordmark">
+          <span class="logo-the">the</span>
+          <span class="logo-serai">serai</span>
+          <span class="logo-inspired">— INSPIRED RESORTS —</span>
+        </span>
+      </a>
+
+      <div class="header-center">
+        <span class="header-resort-name">The Serai Kabini</span>
+        <div class="resorts-dropdown" id="resortsDropdown">
+          <button type="button" class="resorts-trigger" id="resortsTrigger" aria-expanded="false" aria-haspopup="true">
+            RESORTS
+            <svg class="chevron" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+          </button>
+          <ul class="resorts-menu" id="resortsMenu">
+            <li><a href="#">The Serai Bandipur</a></li>
+            <li><a href="#">The Serai Chikmagalur</a></li>
+            <li><a href="#home">The Serai Kabini</a></li>
+            <li><a href="#">Barefoot at Havelock, Andaman</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="header-contact">
+        <a href="tel:+918048893964" class="header-phone">+91 80 4889 3964</a>
+        <button type="button" class="btn-book-header" id="bookNowHeader">BOOK NOW</button>
+        <a href="mailto:enquiries@theserai.in" class="header-email">enquiries@theserai.in</a>
+      </div>
+    </div>
+
+    <nav class="header-nav container" aria-label="Main navigation">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#rooms">OUR ROOMS</a></li>
+        <li><a href="#experiences">EXPERIENCES</a></li>
+        <li><a href="#packages">PACKAGES</a></li>
+        <li><a href="#dining">DINING</a></li>
+        <li><a href="#spa">SPA</a></li>
+        <li><a href="#conferences">CONFERENCES</a></li>
+        <li><a href="#gallery">GALLERY</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero (home) -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <video autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1564349683136-77e08db1eea2?w=1920&q=80">
+        <source src="https://videos.pexels.com/video-files/3571264/3571264-uhd_2560_1440_25fps.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <p class="hero-tagline">inspired by the waterfront</p>
+      <h1>The Serai Kabini</h1>
+      <p class="hero-subtitle">The Best Resort in Kabini</p>
+    </div>
+    <div class="booking-widget container" id="booking">
+      <form class="booking-form" id="bookingForm">
+        <div class="booking-field">
+          <label for="checkIn">Check In</label>
+          <input type="date" id="checkIn" name="checkIn" required>
+        </div>
+        <div class="booking-field">
+          <label for="checkOut">Check Out</label>
+          <input type="date" id="checkOut" name="checkOut" required>
+        </div>
+        <div class="booking-field">
+          <label for="adults">Adults</label>
+          <select id="adults" name="adults">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="children">Children</label>
+          <select id="children" name="children">
+            <option value="0" selected>0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="promo">Promo Code</label>
+          <input type="text" id="promo" name="promo" placeholder="Optional">
+        </div>
+        <button type="submit" class="btn-primary">Check Availability</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Intro (home) -->
+  <section class="intro section">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-text">
+          <p class="section-label">Welcome</p>
+          <h2>An ethereal light dances over the waters of Kabini</h2>
+          <p>The languid lilt of elephants – their silhouettes against the sun – swim and sway in the water's bund, while deer dot the banks and birds glide into the horizon's haze. A junglescape of river, trees and hills stretches across a picturesque expanse.</p>
+          <p>Beside Kabini's backwater banks, The Serai Kabini stands as the best resort in Kabini, with <strong>20 exclusive riverside residences</strong>.</p>
+        </div>
+        <div class="intro-image">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08db1eea2?w=800&q=80" alt="Elephants at Kabini river" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location & Weather (home) -->
+  <section class="location-bar">
+    <div class="container location-grid">
+      <div class="location-item">
+        <span class="location-label">Location</span>
+        <span class="location-value">Karnataka, India</span>
+      </div>
+      <div class="location-item">
+        <span class="location-label">Distance from Bangalore</span>
+        <span class="location-value">220 km</span>
+      </div>
+      <div class="location-item">
+        <span class="location-label">Nearest Airport</span>
+        <span class="location-value">Mysore (75 km)</span>
+      </div>
+      <div class="location-item weather" id="weatherWidget">
+        <span class="location-label">Weather Today</span>
+        <span class="location-value" id="weatherTemp">Kabini, Karnataka</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Kabini (home) -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=80" alt="Kabini landscape" loading="lazy">
+        </div>
+        <div class="about-text">
+          <p class="section-label">About Kabini</p>
+          <h2>Nature's Paradise</h2>
+          <p>The Serai Kabini is only 220 km away, making it a perfect weekend getaway from Bangalore. The nearest international airports are Kannur (112 km), Calicut (151 km), Bengaluru (260 km) & Coimbatore (240 km). Mysore (75 km) is the nearest domestic airport.</p>
+          <p>Located on the Southeastern end of Nagarhole National Park, Kabini is home to one of the largest numbers of elephants in Asia. The river attracts these majestic animals in big herds. Besides, over 300 species of birds are spotted throughout the year.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-num">300+</span>
+              <span class="stat-label">Bird Species</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">20</span>
+              <span class="stat-label">Riverside Residences</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">75 km</span>
+              <span class="stat-label">To Mysore Airport</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Explore quick links (home) -->
+  <section class="explore section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Explore</p>
+        <h2>Discover The Serai Kabini</h2>
+        <p class="section-desc">Select a section below or use the menu above to explore our rooms, experiences, and more.</p>
+      </div>
+      <div class="explore-grid">
+        <a href="#rooms" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&q=80" alt="Rooms" loading="lazy">
+          <span>Our Rooms</span>
+        </a>
+        <a href="#experiences" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1557050543-4d7f4e0713dd?w=400&q=80" alt="Experiences" loading="lazy">
+          <span>Experiences</span>
+        </a>
+        <a href="#packages" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=400&q=80" alt="Packages" loading="lazy">
+          <span>Packages</span>
+        </a>
+        <a href="#dining" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80" alt="Dining" loading="lazy">
+          <span>Dining</span>
+        </a>
+        <a href="#spa" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=400&q=80" alt="Spa" loading="lazy">
+          <span>Spa</span>
+        </a>
+        <a href="#gallery" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08db1eea2?w=400&q=80" alt="Gallery" loading="lazy">
+          <span>Gallery</span>
+        </a>
+        <a href="#conferences" class="explore-card">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=400&q=80" alt="Conferences" loading="lazy">
+          <span>Conferences</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms -->
+  <section class="rooms section" id="rooms">
+    <div class="page-banner">
+      <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1920&q=80" alt="Luxury room at Kabini" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Stay With Us</p>
+        <h2>Our Rooms</h2>
+        <p>20 exclusive riverside residences beside Kabini's backwater banks</p>
+      </div>
+    </div>
+    <div class="container page-body">
+      <div class="page-intro">
+        <p>Rest by the river and let everything else flow. Each residence is designed for ultimate calm — private verandahs, river views, and the gentle sounds of the wilderness. Choose from three distinctive categories, each offering a unique way to experience Kabini.</p>
+      </div>
+      <div class="rooms-grid rooms-grid-detailed">
+        <article class="room-card room-card-detailed">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" alt="Waterfront Verandah" loading="lazy">
+            <span class="room-badge">Riverside</span>
+          </div>
+          <div class="room-content">
+            <h3>The Waterfront Verandah</h3>
+            <p>Wake to the gentle sounds of the river. A serene verandah overlooking Kabini's backwaters, perfect for morning tea and sunset contemplation.</p>
+            <ul class="room-meta">
+              <li><strong>Size:</strong> 650 sq. ft.</li>
+              <li><strong>Bed:</strong> King-size</li>
+              <li><strong>View:</strong> River & forest</li>
+              <li><strong>From:</strong> <span class="price-tag">₹18,500 / night</span></li>
+            </ul>
+            <ul class="amenity-tags">
+              <li>River-view verandah</li>
+              <li>Rain shower</li>
+              <li>Minibar</li>
+              <li>Wi-Fi</li>
+            </ul>
+            <button type="button" class="room-link book-trigger">View Details & Book</button>
+          </div>
+        </article>
+        <article class="room-card room-card-detailed featured">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" alt="Waterfront Villa" loading="lazy">
+            <span class="room-badge">Premium</span>
+          </div>
+          <div class="room-content">
+            <h3>Waterfront Villa</h3>
+            <p>Luxurious villa with private deck, plunge pool, and uninterrupted views of the Kabini river. Ideal for couples and small families.</p>
+            <ul class="room-meta">
+              <li><strong>Size:</strong> 1,200 sq. ft.</li>
+              <li><strong>Bed:</strong> King-size + living area</li>
+              <li><strong>View:</strong> Panoramic river</li>
+              <li><strong>From:</strong> <span class="price-tag">₹32,000 / night</span></li>
+            </ul>
+            <ul class="amenity-tags">
+              <li>Private plunge pool</li>
+              <li>Outdoor deck</li>
+              <li>Butler service</li>
+              <li>Complimentary safari</li>
+            </ul>
+            <button type="button" class="room-link book-trigger">View Details & Book</button>
+          </div>
+        </article>
+        <article class="room-card room-card-detailed">
+          <div class="room-image">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" alt="The Residence" loading="lazy">
+            <span class="room-badge">Exclusive</span>
+          </div>
+          <div class="room-content">
+            <h3>The Residence</h3>
+            <p>Our most exclusive accommodation — spacious living, private garden, dedicated host, and bespoke experiences tailored to you.</p>
+            <ul class="room-meta">
+              <li><strong>Size:</strong> 2,400 sq. ft.</li>
+              <li><strong>Bed:</strong> 2 bedrooms + study</li>
+              <li><strong>View:</strong> Private garden & river</li>
+              <li><strong>From:</strong> <span class="price-tag">₹58,000 / night</span></li>
+            </ul>
+            <ul class="amenity-tags">
+              <li>Private garden</li>
+              <li>Dining pavilion</li>
+              <li>Personal host</li>
+              <li>Private boat safari</li>
+            </ul>
+            <button type="button" class="room-link book-trigger">View Details & Book</button>
+          </div>
+        </article>
+      </div>
+      <div class="info-note">
+        <p>All rates are indicative and vary by season. Breakfast included. Extra bed and child policy available on request.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experiences -->
+  <section class="experiences section" id="experiences">
+    <div class="experiences-hero">
+      <img src="https://images.unsplash.com/photo-1557050543-4d7f4e0713dd?w=1920&q=80" alt="Wildlife safari" loading="lazy">
+      <div class="experiences-overlay"></div>
+      <div class="page-banner-content container experiences-banner-text">
+        <p class="section-label light">Discover</p>
+        <h2>Experiences</h2>
+        <p>Adventures curated by naturalists in the heart of Nagarhole</p>
+      </div>
+    </div>
+    <div class="container page-body experiences-page-body">
+      <p class="page-intro centered">From dawn safaris to starlit coracle rides, every moment at Kabini connects you with one of India's richest wildlife corridors. Our in-house naturalists ensure safe, insightful journeys into the wild.</p>
+      <div class="experiences-grid experiences-grid-expanded">
+        <article class="experience-card">
+          <h3>Wildlife Safari</h3>
+          <p>Guided jeep safaris through Nagarhole National Park to spot elephants, tigers, leopards, and over 300 bird species.</p>
+          <ul class="experience-details">
+            <li>Duration: 2–3 hours</li>
+            <li>Best time: Early morning & evening</li>
+            <li>Includes: Naturalist guide</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <h3>Boat Safari</h3>
+          <p>Drift along Kabini's backwaters as herds of elephants gather at the river's edge — a signature Kabini experience.</p>
+          <ul class="experience-details">
+            <li>Duration: 1.5 hours</li>
+            <li>Best time: Sunset</li>
+            <li>Includes: Life jackets, guide</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <h3>Coracle Ride</h3>
+          <p>Traditional round boat rides through tranquil waters surrounded by lush greenery and bird calls.</p>
+          <ul class="experience-details">
+            <li>Duration: 45 minutes</li>
+            <li>Best time: Morning</li>
+            <li>Includes: Local boatman</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <h3>Nature Walks</h3>
+          <p>Expert naturalists lead you through forest trails teeming with flora, butterflies, and hidden wildlife.</p>
+          <ul class="experience-details">
+            <li>Duration: 1 hour</li>
+            <li>Best time: Early morning</li>
+            <li>Includes: Binoculars on request</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <h3>Bird Watching</h3>
+          <p>Spot hornbills, eagles, kingfishers, and migratory species with our resident birding expert.</p>
+          <ul class="experience-details">
+            <li>Duration: 2 hours</li>
+            <li>Best time: Dawn</li>
+            <li>Includes: Bird checklist</li>
+          </ul>
+        </article>
+        <article class="experience-card">
+          <h3>Star Gazing</h3>
+          <p>Unpolluted skies over Kabini offer spectacular views — guided sessions with telescope on the deck.</p>
+          <ul class="experience-details">
+            <li>Duration: 1 hour</li>
+            <li>Best time: Clear nights</li>
+            <li>Includes: Warm beverages</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Packages -->
+  <section class="packages section" id="packages">
+    <div class="page-banner page-banner-short">
+      <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1920&q=80" alt="Resort getaway" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Special Offers</p>
+        <h2>Packages</h2>
+        <p>Curated stays for every kind of traveller</p>
+      </div>
+    </div>
+    <div class="container page-body">
+      <p class="page-intro centered">Each package combines accommodation, dining, and signature experiences. Taxes extra. Advance booking recommended for weekends and holidays.</p>
+      <div class="packages-grid">
+        <article class="package-card">
+          <div class="package-image">
+            <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" alt="Weekend getaway" loading="lazy">
+            <span class="package-duration">2 Nights / 3 Days</span>
+          </div>
+          <div class="package-content">
+            <h3>Weekend Getaway</h3>
+            <p>Perfect escape from Bangalore — unwind by the river with wildlife and wellness.</p>
+            <ul class="package-includes">
+              <li>2 nights in Waterfront Verandah</li>
+              <li>Daily breakfast & dinner</li>
+              <li>One jeep safari</li>
+              <li>₹2,000 spa credit</li>
+              <li>Welcome drink on arrival</li>
+            </ul>
+            <span class="package-price">From ₹28,000 <small>per couple</small></span>
+            <button type="button" class="btn-outline book-trigger">Book Package</button>
+          </div>
+        </article>
+        <article class="package-card">
+          <div class="package-image">
+            <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=600&q=80" alt="Romantic retreat" loading="lazy">
+            <span class="package-duration">2 Nights / 3 Days</span>
+          </div>
+          <div class="package-content">
+            <h3>Romantic Retreat</h3>
+            <p>An intimate riverside escape designed for couples celebrating love amidst nature.</p>
+            <ul class="package-includes">
+              <li>2 nights in Waterfront Villa</li>
+              <li>Candlelit dinner by the river</li>
+              <li>Champagne & flower arrangement</li>
+              <li>Private boat safari</li>
+              <li>Couples spa treatment (60 min)</li>
+            </ul>
+            <span class="package-price">From ₹45,000 <small>per couple</small></span>
+            <button type="button" class="btn-outline book-trigger">Book Package</button>
+          </div>
+        </article>
+        <article class="package-card">
+          <div class="package-image">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=600&q=80" alt="Wildlife explorer" loading="lazy">
+            <span class="package-duration">3 Nights / 4 Days</span>
+          </div>
+          <div class="package-content">
+            <h3>Wildlife Explorer</h3>
+            <p>Deep dive into Kabini's wilderness with multiple safaris and expert naturalist sessions.</p>
+            <ul class="package-includes">
+              <li>3 nights accommodation</li>
+              <li>3 jeep safaris + 1 boat safari</li>
+              <li>2 guided nature walks</li>
+              <li>Bird watching session</li>
+              <li>All meals included</li>
+            </ul>
+            <span class="package-price">From ₹52,000 <small>per couple</small></span>
+            <button type="button" class="btn-outline book-trigger">Book Package</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dining -->
+  <section class="dining-spa section" id="dining">
+    <div class="page-banner page-banner-short">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&q=80" alt="Fine dining" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Culinary</p>
+        <h2>Dining</h2>
+        <p>Wildgrass &amp; Outpost — flavours of the forest and river</p>
+      </div>
+    </div>
+    <div class="dining-spa-grid dining-page-grid">
+      <article class="dining-card">
+        <div class="dining-image">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Wildgrass restaurant" loading="lazy">
+        </div>
+        <div class="dining-content dining-content-light">
+          <p class="dining-label">Restaurant</p>
+          <h3>Wildgrass <em>the restaurant</em></h3>
+          <p>Feast between the hills and misty forests. Farm-to-table cuisine celebrating local flavours and global techniques.</p>
+          <div class="dining-info">
+            <p><strong>Hours:</strong> Breakfast 7:30–10:30 AM · Lunch 12:30–3:00 PM · Dinner 7:30–10:30 PM</p>
+            <p><strong>Cuisine:</strong> Indian, Continental & regional Karnataka specialities</p>
+          </div>
+          <h4 class="menu-highlights-title">Menu Highlights</h4>
+          <ul class="menu-highlights">
+            <li>Kabini River Fish Curry</li>
+            <li>Coorg-style Pandi Curry</li>
+            <li>Wood-fired artisan breads</li>
+            <li>Seasonal forest-to-table salads</li>
+          </ul>
+        </div>
+      </article>
+      <article class="dining-card reverse">
+        <div class="dining-image">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=800&q=80" alt="The Outpost bar" loading="lazy">
+        </div>
+        <div class="dining-content dining-content-light">
+          <p class="dining-label">Bar</p>
+          <h3>Outpost <em>the bar</em></h3>
+          <p>Sundowners by the river with craft cocktails, fine wines, and panoramic views of the Kabini wilderness.</p>
+          <div class="dining-info">
+            <p><strong>Hours:</strong> 5:00 PM – 11:00 PM daily</p>
+            <p><strong>Setting:</strong> Open-air deck overlooking the backwaters</p>
+          </div>
+          <h4 class="menu-highlights-title">Signature Serves</h4>
+          <ul class="menu-highlights">
+            <li>Kabini Sunset — house cocktail</li>
+            <li>Curated Indian & international wines</li>
+            <li>Artisan cheese & charcuterie platters</li>
+            <li>Smoked kebab skewers</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Spa -->
+  <section class="spa section" id="spa">
+    <div class="page-banner page-banner-short">
+      <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=1920&q=80" alt="Spa wellness" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Wellness</p>
+        <h2>Oma Spa</h2>
+        <p>Restore balance in nature's embrace</p>
+      </div>
+    </div>
+    <div class="container page-body">
+      <p class="page-intro centered">Oma draws from ancient Ayurvedic and aromatherapy traditions. Each treatment is designed to harmonise body and mind, using natural oils and techniques performed by skilled therapists.</p>
+      <div class="spa-layout">
+        <div class="spa-image-block">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Oma spa treatment room" loading="lazy">
+        </div>
+        <div class="spa-treatments">
+          <h3>Treatments &amp; Rituals</h3>
+          <ul class="treatment-list">
+            <li>
+              <span class="treatment-name">Abhyanga — Full Body Massage</span>
+              <span class="treatment-time">60 / 90 min</span>
+            </li>
+            <li>
+              <span class="treatment-name">Kabini Aromatherapy</span>
+              <span class="treatment-time">60 min</span>
+            </li>
+            <li>
+              <span class="treatment-name">River Stone Therapy</span>
+              <span class="treatment-time">75 min</span>
+            </li>
+            <li>
+              <span class="treatment-name">Couples Riverside Ritual</span>
+              <span class="treatment-time">90 min</span>
+            </li>
+            <li>
+              <span class="treatment-name">Morning Yoga by the River</span>
+              <span class="treatment-time">Daily 6:30 AM</span>
+            </li>
+            <li>
+              <span class="treatment-name">Meditation &amp; Breathwork</span>
+              <span class="treatment-time">45 min</span>
+            </li>
+          </ul>
+          <p class="spa-hours"><strong>Spa Hours:</strong> 9:00 AM – 8:00 PM · Advance booking recommended</p>
+          <button type="button" class="btn-primary book-trigger">Book a Treatment</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conferences -->
+  <section class="conferences section" id="conferences">
+    <div class="page-banner page-banner-short">
+      <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1920&q=80" alt="Conference venue" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Business & Events</p>
+        <h2>Conferences</h2>
+        <p>Corporate retreats in the wilderness</p>
+      </div>
+    </div>
+    <div class="container page-body">
+      <p class="page-intro centered">Host memorable board meetings, team offsites, and intimate gatherings where luxury meets nature. Our dedicated events team handles every detail from AV setup to bespoke dining.</p>
+      <div class="conference-grid">
+        <article class="conference-card">
+          <h3>The Pavilion</h3>
+          <p>Glass-walled conference hall with panoramic forest views. Ideal for presentations and plenary sessions.</p>
+          <ul class="conference-specs">
+            <li><strong>Capacity:</strong> 80 theatre · 50 classroom</li>
+            <li><strong>Size:</strong> 1,800 sq. ft.</li>
+            <li>Projector, PA system, Wi-Fi</li>
+          </ul>
+        </article>
+        <article class="conference-card">
+          <h3>Boardroom by the River</h3>
+          <p>Intimate executive space for leadership meetings and confidential discussions.</p>
+          <ul class="conference-specs">
+            <li><strong>Capacity:</strong> 12 seated</li>
+            <li><strong>Size:</strong> 400 sq. ft.</li>
+            <li>Video conferencing ready</li>
+          </ul>
+        </article>
+        <article class="conference-card">
+          <h3>Outdoor Amphitheatre</h3>
+          <p>Open-air venue for team-building activities, product launches, and evening events.</p>
+          <ul class="conference-specs">
+            <li><strong>Capacity:</strong> 120 guests</li>
+            <li>Riverside lawn setting</li>
+            <li>Evening lighting &amp; sound</li>
+          </ul>
+        </article>
+      </div>
+      <div class="conference-services">
+        <h3>Event Services</h3>
+        <div class="service-tags">
+          <span>Custom catering</span>
+          <span>Team-building safaris</span>
+          <span>Welcome cocktails</span>
+          <span>Branding &amp; signage</span>
+          <span>Transport coordination</span>
+          <span>Dedicated event manager</span>
+        </div>
+      </div>
+      <div class="conferences-cta">
+        <a href="#contact" class="btn-outline">Enquire Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery section" id="gallery">
+    <div class="page-banner page-banner-short">
+      <img src="https://images.unsplash.com/photo-1564349683136-77e08db1eea2?w=1920&q=80" alt="Kabini wildlife" loading="lazy">
+      <div class="page-banner-overlay"></div>
+      <div class="page-banner-content container">
+        <p class="section-label light">Visual Journey</p>
+        <h2>Gallery</h2>
+        <p>Moments from Kabini's riverside wilderness</p>
+      </div>
+    </div>
+    <div class="container page-body">
+      <div class="gallery-filters" id="galleryFilters">
+        <button type="button" class="gallery-filter active" data-filter="all">All</button>
+        <button type="button" class="gallery-filter" data-filter="wildlife">Wildlife</button>
+        <button type="button" class="gallery-filter" data-filter="resort">Resort</button>
+        <button type="button" class="gallery-filter" data-filter="dining">Dining</button>
+        <button type="button" class="gallery-filter" data-filter="experiences">Experiences</button>
+      </div>
+      <div class="gallery-grid gallery-grid-expanded">
+        <div class="gallery-item large" data-category="wildlife">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08db1eea2?w=900&q=80" alt="Elephants at Kabini" loading="lazy">
+          <span class="gallery-caption">Elephants at the river</span>
+        </div>
+        <div class="gallery-item" data-category="resort">
+          <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=500&q=80" alt="Resort pool" loading="lazy">
+          <span class="gallery-caption">Waterfront Villa</span>
+        </div>
+        <div class="gallery-item" data-category="experiences">
+          <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=500&q=80" alt="River view" loading="lazy">
+          <span class="gallery-caption">Kabini backwaters</span>
+        </div>
+        <div class="gallery-item" data-category="resort">
+          <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=500&q=80" alt="Luxury room" loading="lazy">
+          <span class="gallery-caption">Riverside residence</span>
+        </div>
+        <div class="gallery-item" data-category="resort">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=500&q=80" alt="Spa therapy" loading="lazy">
+          <span class="gallery-caption">Oma Spa</span>
+        </div>
+        <div class="gallery-item large" data-category="wildlife">
+          <img src="https://images.unsplash.com/photo-1557050543-4d7f4e0713dd?w=900&q=80" alt="Wildlife" loading="lazy">
+          <span class="gallery-caption">Jungle safari</span>
+        </div>
+        <div class="gallery-item" data-category="dining">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500&q=80" alt="Dining" loading="lazy">
+          <span class="gallery-caption">Wildgrass restaurant</span>
+        </div>
+        <div class="gallery-item" data-category="experiences">
+          <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=500&q=80" alt="Boat safari" loading="lazy">
+          <span class="gallery-caption">Boat safari</span>
+        </div>
+        <div class="gallery-item" data-category="dining">
+          <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=500&q=80" alt="Bar" loading="lazy">
+          <span class="gallery-caption">The Outpost bar</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews (home) -->
+  <section class="reviews section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Guest Stories</p>
+        <h2>Reviews</h2>
+      </div>
+      <div class="reviews-slider" id="reviewsSlider">
+        <article class="review-card active">
+          <p class="review-title">Excellent team</p>
+          <p class="review-text">An excellent team delivering a seamless experience.</p>
+          <div class="review-author">
+            <span class="author-name">Mr. Diwakar</span>
+            <span class="author-date">Nov 2025</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-title">Awesome facilities</p>
+          <p class="review-text">Awesome facilities, excellent hospitality, and a truly wonderful experience.</p>
+          <div class="review-author">
+            <span class="author-name">Mr. Vinod Urs</span>
+            <span class="author-date">Dec 2025</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-title">Helpful and responsive staff</p>
+          <p class="review-text">Great service and ambience. The staff was very helpful and responsive throughout the stay.</p>
+          <div class="review-author">
+            <span class="author-name">Mr. Jainam Mitesh Shah</span>
+            <span class="author-date">Dec 2025</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-title">Very good food</p>
+          <p class="review-text">Great hospitality by the staff, along with very good food and comfortable stay arrangements.</p>
+          <div class="review-author">
+            <span class="author-name">Mr. Aditya Mittal A</span>
+            <span class="author-date">Dec 2025</span>
+          </div>
+        </article>
+        <article class="review-card">
+          <p class="review-title">Fantabulous stay</p>
+          <p class="review-text">A fantabulous stay. Will surely visit again.</p>
+          <div class="review-author">
+            <span class="author-name">Ms. Ashika A</span>
+            <span class="author-date">Jan 2026</span>
+          </div>
+        </article>
+      </div>
+      <div class="reviews-nav">
+        <button class="review-btn prev" id="reviewPrev" aria-label="Previous review">&#8592;</button>
+        <div class="review-dots" id="reviewDots"></div>
+        <button class="review-btn next" id="reviewNext" aria-label="Next review">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact (home) -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="section-label">Get In Touch</p>
+          <h2>Reach Out to Us</h2>
+          <address class="contact-address">
+            <p>No - 60/1, Nishana, Karapura Taluk Antarasante,<br>Uttarahalli Hobli, Heggadadevankote,<br>Karnataka 571116</p>
+          </address>
+          <ul class="contact-list">
+            <li><a href="tel:+918048893964">+91 80 48893964</a> <span>Reservation Office</span></li>
+            <li><a href="tel:+918228297499">+91 8228297499</a> <span>Resort Landline</span></li>
+            <li><a href="tel:+919945602305">+91 9945602305</a> <span>Resort Mobile</span></li>
+            <li><a href="mailto:enquiries@theserai.in">enquiries@theserai.in</a></li>
+            <li><a href="mailto:kabini@theserai.in">kabini@theserai.in</a></li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <div class="form-field">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" name="firstName" required>
+            </div>
+            <div class="form-field">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" name="lastName" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-field">
+              <label for="phone">Contact Number</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="resort">Preferred Resort</label>
+            <select id="resort" name="resort">
+              <option value="kabini" selected>The Serai Kabini</option>
+              <option value="bandipur">The Serai Bandipur</option>
+              <option value="chikmagalur">The Serai Chikmagalur</option>
+              <option value="havelock">Barefoot at Havelock</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="preferredDates">Preferred Dates</label>
+            <input type="text" id="preferredDates" name="preferredDates" placeholder="e.g. March 15-18, 2026">
+          </div>
+          <div class="form-field checkbox-field">
+            <input type="checkbox" id="consent" name="consent" required>
+            <label for="consent">I agree to receive communications from The Serai</label>
+          </div>
+          <button type="submit" class="btn-primary">Submit</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-main">The Serai</span>
+        <span class="logo-sub">Kabini</span>
+        <p>Inspired by the waterfront. A luxury riverside retreat in the heart of Kabini.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#rooms">Our Rooms</a></li>
+          <li><a href="#experiences">Experiences</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#dining">Dining</a></li>
+          <li><a href="#spa">Spa</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Information</h4>
+        <ul>
+          <li><a href="#about">About Kabini</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>kabini@theserai.in</p>
+        <p>+91 9945602305</p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; 2026 The Serai Kabini. All rights reserved.</p>
+      <p class="footer-note">Images &amp; video from Unsplash &amp; Pexels (reference placeholders)</p>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      <h3>Book Your Stay</h3>
+      <form class="booking-form modal-form" id="modalBookingForm">
+        <div class="booking-field">
+          <label for="modalCheckIn">Check In</label>
+          <input type="date" id="modalCheckIn" name="checkIn" required>
+        </div>
+        <div class="booking-field">
+          <label for="modalCheckOut">Check Out</label>
+          <input type="date" id="modalCheckOut" name="checkOut" required>
+        </div>
+        <div class="booking-field">
+          <label for="modalAdults">Adults</label>
+          <select id="modalAdults" name="adults">
+            <option value="1">1</option>
+            <option value="2" selected>2</option>
+            <option value="3">3</option>
+          </select>
+        </div>
+        <div class="booking-field">
+          <label for="modalChildren">Children</label>
+          <select id="modalChildren" name="children">
+            <option value="0" selected>0</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary full-width">Check Availability</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <img src="" alt="Gallery image" id="lightboxImg">
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
